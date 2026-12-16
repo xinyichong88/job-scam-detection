@@ -8,9 +8,7 @@ Table of Contents
 5. Project Scope and Limitations
 6. Technologies Used
 7. System Architecture
-8. Machine Learning Methodology
-9. Dataset
-10. Model Evaluation
+8. Methodology
 
 ## About the Project
 The main purpose of JobShield is to help job seekers and fresh graduates identify potentially fraudulent recruitment messages. Nowadays, job scams are becoming increasingly common, with scammers using attractive salary offers and urgent recruitment messages to lure job seekers. As a result, it can be difficult for individuals to distinguish between legitimate and fraudulent job opportunities.
