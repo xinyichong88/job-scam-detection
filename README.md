@@ -81,5 +81,5 @@ Libraries & Services - DDGS, Feedparser, GitHub Actions
 
 ## Methodology
 The following diagram illustrates the Incremental Model Methodology used in JobShield.
-![JobShield Methodology](images/Methodology_XY.png)
+![JobShield Methodology](images/Methodology_XY.drawio.png)
 
