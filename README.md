@@ -78,6 +78,8 @@ Machine Learning Libraries - Scikit-learn, Imbalanced-learn (SMOTE)
 Libraries & Services - DDGS, Feedparser, GitHub Actions
 
 ## System Architecture
+The following diagram illustrates the system architecture used in JobShield.
+![JobShield Methodology](images/SystemArchitecture_XY.drawio.png)
 
 ## Methodology
 The following diagram illustrates the Incremental Model Methodology used in JobShield.
